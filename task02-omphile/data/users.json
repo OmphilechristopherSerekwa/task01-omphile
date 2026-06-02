@@ -1,0 +1,38 @@
+[
+  {
+    "id": 1,
+    "name": "Omphile Serekwa",
+    "email": "omphileserekwa@example.com",
+    "age": 26
+  },
+  {
+    "id": 2,
+    "name": "Buhle Mbonane",
+    "email": "buhlembonane@example.com",
+    "age": 22
+  },
+  {
+    "id": 3,
+    "name": "Kamogelo Mopapa",
+    "email": "kamogelomopapa@example.com",
+    "age": 25
+  },
+  {
+    "id": 4,
+    "name": "Omphile Serekwa",
+    "email": "omphile@gmail.com",
+    "age": 21
+  },
+  {
+    "id": 5,
+    "name": "Romeo siwisa",
+    "email": "Romeo@gmail.com",
+    "age": 31
+  },
+  {
+    "id": 6,
+    "name": "Tumelo Makgolo",
+    "email": "Tumelo@gmail.com",
+    "age": 58
+  }
+]
